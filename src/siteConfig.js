@@ -1,0 +1,120 @@
+const siteConfig = {
+  business: {
+    name: 'Discovery Store',
+    tagline: 'Brisas del Golf',
+    fullName: 'Discovery Store | Brisas del Golf',
+    description: 'Tu papelería de confianza en el corazón del vecindario. Útiles escolares, materiales para maquetas, artículos para fiestas y mucho más.',
+    address: 'Al lado del Banco Nacional, P.H. Las Arcadas, Calle Principal, Panamá',
+    phone: '395-0344',
+    whatsapp: 'https://wa.me/5073950344?text=Hola%2C%20me%20gustar%C3%ADa%20saber%20m%C3%A1s%20sobre%20sus%20productos%20y%20horarios.',
+    whatsappShort: 'https://wa.me/5073950344',
+    rating: 4.9,
+    reviewCount: 3,
+  },
+  hours: [
+    { day: 'Lunes', hours: 'Por confirmar' },
+    { day: 'Martes', hours: 'Por confirmar' },
+    { day: 'Miércoles', hours: '11:00 a.m. – 9:30 p.m.' },
+    { day: 'Jueves', hours: 'Por confirmar' },
+    { day: 'Viernes', hours: 'Por confirmar' },
+    { day: 'Sábado', hours: 'Por confirmar' },
+    { day: 'Domingo', hours: 'Por confirmar' },
+  ],
+  categories: [
+    {
+      id: 1,
+      title: 'Útiles Escolares',
+      description: 'Cuadernos, lápices, bolígrafos, colores, tijeras, reglas y todo lo que necesitas para el regreso a clases.',
+      icon: '✏️',
+      color: 'bg-yellow-400',
+      textColor: 'text-blue-900',
+    },
+    {
+      id: 2,
+      title: 'Libros de Texto',
+      description: 'Amplia selección de libros escolares para todos los niveles y materias del currículo panameño.',
+      icon: '📚',
+      color: 'bg-blue-600',
+      textColor: 'text-white',
+    },
+    {
+      id: 3,
+      title: 'Materiales para Maquetas',
+      description: 'Cartón, fomy, palitos, pegamento, pinturas y materiales especializados para tus proyectos escolares.',
+      icon: '🔨',
+      color: 'bg-red-500',
+      textColor: 'text-white',
+    },
+    {
+      id: 4,
+      title: 'Artículos para Fiestas',
+      description: 'Globos, decoraciones, piñatas, vajillas desechables y todo lo que necesitas para una celebración perfecta.',
+      icon: '🎉',
+      color: 'bg-yellow-300',
+      textColor: 'text-blue-900',
+    },
+    {
+      id: 5,
+      title: 'Papelería General',
+      description: 'Papel bond, folders, grapas, clips, cintas adhesivas y artículos de oficina para el día a día.',
+      icon: '📄',
+      color: 'bg-blue-800',
+      textColor: 'text-white',
+    },
+    {
+      id: 6,
+      title: 'Mucho Más',
+      description: 'Sorpréndete con la gran variedad de productos que tenemos disponibles. ¡Siempre encuentras lo que buscas!',
+      icon: '🌟',
+      color: 'bg-red-600',
+      textColor: 'text-white',
+    },
+  ],
+  reviews: [
+    {
+      id: 1,
+      name: 'Luis Salesman',
+      rating: 5,
+      text: '¡Buen lugar, hay de todo para la escuela y las fiestas de cumpleaños, y muchas cosas para maquetas! ¡También hay libros de texto escolar!',
+      badge: 'Guía Local · 85 reseñas',
+    },
+    {
+      id: 2,
+      name: 'Hugo16071',
+      rating: 5,
+      text: 'Muy buena atención y sorprendentemente tienen de todo. ¡Un lugar increíble que supera las expectativas!',
+      badge: 'Cliente verificado',
+    },
+    {
+      id: 3,
+      name: 'Isa De León',
+      rating: 5,
+      text: '¡Amo ese lugar, tienen de todo! Se merecen más de 5 estrellas. Son muy amables y atienden muy bien a todos los clientes. Si vas a buscar algo de papelería, ese es tu lugar.',
+      badge: 'Cliente frecuente',
+    },
+  ],
+  faqs: [
+    {
+      q: '¿Qué tipos de productos venden?',
+      a: 'Vendemos útiles escolares, libros de texto, materiales para maquetas, artículos para fiestas de cumpleaños, papelería general y mucho más. ¡Tenemos de todo!',
+    },
+    {
+      q: '¿Tienen libros de texto para todos los grados?',
+      a: 'Sí, contamos con una amplia selección de libros de texto para todos los niveles del sistema educativo panameño.',
+    },
+    {
+      q: '¿Dónde están ubicados exactamente?',
+      a: 'Estamos al lado del Banco Nacional, en el P.H. Las Arcadas, Calle Principal, en el área de Brisas del Golf, Panamá.',
+    },
+    {
+      q: '¿Puedo hacer pedidos por WhatsApp?',
+      a: 'Claro que sí. Puedes escribirnos por WhatsApp al +507 395-0344 para consultar disponibilidad, precios y hacer tu pedido.',
+    },
+    {
+      q: '¿Cuál es su horario de atención?',
+      a: 'Confirmado: los miércoles atendemos de 11:00 a.m. a 9:30 p.m. Para el horario completo de la semana, contáctanos directamente por WhatsApp.',
+    },
+  ],
+}
+
+export default siteConfig
